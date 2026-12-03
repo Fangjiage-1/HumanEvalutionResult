@@ -1,0 +1,909 @@
+{
+  "format": "offline-human-eval-v2",
+  "study": "actual200_v3",
+  "rater": "R08",
+  "exported_at": "2026-11-27T12:39:44.349Z",
+  "current_page": 200,
+  "answers": {
+    "xsum-051": {
+      "faithfulness": "tie",
+      "coverage": "flrs",
+      "readability": "flrs"
+    },
+    "xsum-015": {
+      "faithfulness": "flrs",
+      "coverage": "flrs",
+      "readability": "tie"
+    },
+    "xsum-092": {
+      "faithfulness": "tie",
+      "coverage": "flrs",
+      "readability": "tie"
+    },
+    "xsum-076": {
+      "faithfulness": "flrs",
+      "coverage": "flrs",
+      "readability": "tie"
+    },
+    "xsum-031": {
+      "readability": "baseline",
+      "faithfulness": "tie",
+      "coverage": "baseline"
+    },
+    "xsum-008": {
+      "faithfulness": "tie",
+      "coverage": "flrs",
+      "readability": "flrs"
+    },
+    "xsum-005": {
+      "faithfulness": "unable",
+      "coverage": "tie",
+      "readability": "tie"
+    },
+    "xsum-019": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "flrs"
+    },
+    "xsum-049": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "tie"
+    },
+    "xsum-079": {
+      "faithfulness": "tie",
+      "coverage": "baseline",
+      "readability": "tie"
+    },
+    "xsum-014": {
+      "faithfulness": "flrs",
+      "coverage": "flrs",
+      "readability": "tie"
+    },
+    "xsum-039": {
+      "faithfulness": "baseline",
+      "coverage": "baseline",
+      "readability": "tie"
+    },
+    "xsum-037": {
+      "faithfulness": "tie",
+      "coverage": "flrs",
+      "readability": "tie"
+    },
+    "xsum-065": {
+      "faithfulness": "baseline",
+      "coverage": "baseline",
+      "readability": "flrs"
+    },
+    "xsum-062": {
+      "faithfulness": "baseline",
+      "coverage": "tie",
+      "readability": "tie"
+    },
+    "xsum-025": {
+      "faithfulness": "flrs",
+      "coverage": "flrs",
+      "readability": "tie"
+    },
+    "xsum-017": {
+      "readability": "baseline",
+      "faithfulness": "baseline",
+      "coverage": "baseline"
+    },
+    "xsum-038": {
+      "readability": "baseline",
+      "coverage": "flrs",
+      "faithfulness": "tie"
+    },
+    "xsum-082": {
+      "faithfulness": "flrs",
+      "coverage": "tie",
+      "readability": "baseline"
+    },
+    "xsum-012": {
+      "faithfulness": "baseline",
+      "coverage": "baseline",
+      "readability": "tie"
+    },
+    "xsum-089": {
+      "faithfulness": "tie",
+      "coverage": "unable",
+      "readability": "baseline"
+    },
+    "xsum-069": {
+      "readability": "flrs",
+      "faithfulness": "tie",
+      "coverage": "baseline"
+    },
+    "xsum-063": {
+      "readability": "flrs",
+      "faithfulness": "tie",
+      "coverage": "tie"
+    },
+    "xsum-009": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "tie"
+    },
+    "xsum-098": {
+      "coverage": "tie",
+      "faithfulness": "tie",
+      "readability": "flrs"
+    },
+    "xsum-086": {
+      "faithfulness": "flrs",
+      "coverage": "flrs",
+      "readability": "tie"
+    },
+    "xsum-016": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "flrs"
+    },
+    "xsum-048": {
+      "faithfulness": "baseline",
+      "coverage": "tie",
+      "readability": "tie"
+    },
+    "xsum-023": {
+      "faithfulness": "tie",
+      "coverage": "flrs",
+      "readability": "baseline"
+    },
+    "xsum-042": {
+      "readability": "flrs",
+      "coverage": "baseline",
+      "faithfulness": "tie"
+    },
+    "xsum-055": {
+      "readability": "baseline",
+      "coverage": "flrs",
+      "faithfulness": "tie"
+    },
+    "xsum-081": {
+      "readability": "baseline",
+      "coverage": "tie",
+      "faithfulness": "tie"
+    },
+    "xsum-070": {
+      "faithfulness": "tie",
+      "coverage": "baseline",
+      "readability": "tie"
+    },
+    "xsum-060": {
+      "faithfulness": "flrs",
+      "coverage": "baseline",
+      "readability": "tie"
+    },
+    "xsum-088": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "flrs"
+    },
+    "xsum-072": {
+      "coverage": "flrs",
+      "faithfulness": "tie",
+      "readability": "baseline"
+    },
+    "xsum-020": {
+      "faithfulness": "baseline",
+      "coverage": "tie",
+      "readability": "baseline"
+    },
+    "xsum-003": {
+      "coverage": "tie",
+      "faithfulness": "flrs",
+      "readability": "tie"
+    },
+    "xsum-044": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "tie"
+    },
+    "xsum-035": {
+      "faithfulness": "tie",
+      "readability": "flrs",
+      "coverage": "tie"
+    },
+    "xsum-083": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "baseline"
+    },
+    "xsum-057": {
+      "readability": "baseline",
+      "coverage": "baseline",
+      "faithfulness": "tie"
+    },
+    "xsum-028": {
+      "readability": "flrs",
+      "faithfulness": "baseline",
+      "coverage": "tie"
+    },
+    "xsum-077": {
+      "readability": "flrs",
+      "faithfulness": "tie",
+      "coverage": "tie"
+    },
+    "xsum-029": {
+      "readability": "flrs",
+      "faithfulness": "baseline",
+      "coverage": "tie"
+    },
+    "xsum-084": {
+      "readability": "baseline",
+      "faithfulness": "flrs",
+      "coverage": "tie"
+    },
+    "xsum-064": {
+      "readability": "baseline",
+      "coverage": "baseline",
+      "faithfulness": "tie"
+    },
+    "xsum-047": {
+      "readability": "flrs",
+      "coverage": "baseline",
+      "faithfulness": "unable"
+    },
+    "xsum-099": {
+      "readability": "baseline",
+      "coverage": "tie",
+      "faithfulness": "tie"
+    },
+    "xsum-034": {
+      "coverage": "baseline",
+      "faithfulness": "tie",
+      "readability": "flrs"
+    },
+    "xsum-040": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "flrs"
+    },
+    "xsum-061": {
+      "faithfulness": "flrs",
+      "coverage": "tie",
+      "readability": "baseline"
+    },
+    "xsum-000": {
+      "faithfulness": "flrs",
+      "coverage": "baseline",
+      "readability": "flrs"
+    },
+    "xsum-078": {
+      "readability": "flrs",
+      "faithfulness": "flrs",
+      "coverage": "tie"
+    },
+    "xsum-054": {
+      "readability": "flrs",
+      "coverage": "tie",
+      "faithfulness": "flrs"
+    },
+    "xsum-002": {
+      "faithfulness": "flrs",
+      "coverage": "tie",
+      "readability": "flrs"
+    },
+    "xsum-001": {
+      "readability": "baseline",
+      "coverage": "tie",
+      "faithfulness": "flrs"
+    },
+    "xsum-097": {
+      "faithfulness": "baseline",
+      "coverage": "flrs",
+      "readability": "tie"
+    },
+    "xsum-056": {
+      "faithfulness": "baseline",
+      "coverage": "baseline",
+      "readability": "tie"
+    },
+    "xsum-011": {
+      "readability": "flrs",
+      "faithfulness": "tie",
+      "coverage": "tie"
+    },
+    "xsum-087": {
+      "readability": "baseline",
+      "coverage": "baseline",
+      "faithfulness": "tie"
+    },
+    "xsum-013": {
+      "readability": "tie",
+      "coverage": "flrs",
+      "faithfulness": "flrs"
+    },
+    "xsum-080": {
+      "faithfulness": "baseline",
+      "coverage": "tie",
+      "readability": "tie"
+    },
+    "xsum-052": {
+      "readability": "flrs",
+      "faithfulness": "flrs",
+      "coverage": "tie"
+    },
+    "xsum-053": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "tie"
+    },
+    "xsum-022": {
+      "faithfulness": "tie",
+      "coverage": "baseline",
+      "readability": "tie"
+    },
+    "xsum-094": {
+      "readability": "flrs",
+      "faithfulness": "baseline",
+      "coverage": "tie"
+    },
+    "xsum-071": {
+      "readability": "flrs",
+      "coverage": "baseline",
+      "faithfulness": "tie"
+    },
+    "xsum-026": {
+      "faithfulness": "tie",
+      "readability": "flrs",
+      "coverage": "baseline"
+    },
+    "xsum-032": {
+      "readability": "baseline",
+      "faithfulness": "tie",
+      "coverage": "tie"
+    },
+    "xsum-018": {
+      "faithfulness": "flrs",
+      "coverage": "tie",
+      "readability": "baseline"
+    },
+    "xsum-075": {
+      "coverage": "tie",
+      "readability": "baseline",
+      "faithfulness": "tie"
+    },
+    "xsum-043": {
+      "readability": "baseline",
+      "faithfulness": "baseline",
+      "coverage": "tie"
+    },
+    "xsum-010": {
+      "readability": "flrs",
+      "coverage": "flrs",
+      "faithfulness": "tie"
+    },
+    "xsum-004": {
+      "readability": "baseline",
+      "faithfulness": "tie",
+      "coverage": "tie"
+    },
+    "xsum-046": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "tie"
+    },
+    "xsum-068": {
+      "faithfulness": "tie",
+      "readability": "flrs",
+      "coverage": "baseline"
+    },
+    "xsum-073": {
+      "readability": "tie",
+      "coverage": "flrs",
+      "faithfulness": "flrs"
+    },
+    "xsum-093": {
+      "readability": "baseline",
+      "coverage": "tie",
+      "faithfulness": "tie"
+    },
+    "xsum-050": {
+      "readability": "baseline",
+      "faithfulness": "baseline",
+      "coverage": "tie"
+    },
+    "xsum-007": {
+      "readability": "flrs",
+      "coverage": "tie",
+      "faithfulness": "tie"
+    },
+    "xsum-027": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "baseline"
+    },
+    "xsum-021": {
+      "readability": "tie",
+      "coverage": "tie",
+      "faithfulness": "baseline"
+    },
+    "xsum-074": {
+      "readability": "baseline",
+      "faithfulness": "flrs",
+      "coverage": "flrs"
+    },
+    "xsum-033": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "flrs"
+    },
+    "xsum-030": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "flrs"
+    },
+    "xsum-058": {
+      "readability": "flrs",
+      "coverage": "baseline",
+      "faithfulness": "tie"
+    },
+    "xsum-067": {
+      "readability": "baseline",
+      "faithfulness": "tie",
+      "coverage": "baseline"
+    },
+    "xsum-036": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "baseline"
+    },
+    "xsum-095": {
+      "faithfulness": "tie",
+      "readability": "baseline",
+      "coverage": "tie"
+    },
+    "xsum-006": {
+      "faithfulness": "baseline",
+      "coverage": "flrs",
+      "readability": "tie"
+    },
+    "xsum-024": {
+      "faithfulness": "tie",
+      "coverage": "tie",
+      "readability": "tie"
+    },
+    "xsum-091": {
+      "readability": "flrs",
+      "faithfulness": "tie",
+      "coverage": "tie"
+    },
+    "xsum-096": {
+      "faithfulness": "flrs",
+      "coverage": "tie",
+      "readability": "baseline"
+    },
+    "xsum-059": {
+      "readability": "baseline",
+      "faithfulness": "tie",
+      "coverage": "flrs"
+    },
+    "xsum-090": {
+      "readability": "tie",
+      "coverage": "flrs",
+      "faithfulness": "flrs"
+    },
+    "xsum-085": {
+      "coverage": "baseline",
+      "faithfulness": "tie",
+      "readability": "flrs"
+    },
+    "xsum-041": {
+      "faithfulness": "flrs",
+      "coverage": "baseline",
+      "readability": "tie"
+    },
+    "xsum-066": {
+      "readability": "flrs",
+      "faithfulness": "baseline",
+      "coverage": "baseline"
+    },
+    "xsum-045": {
+      "readability": "baseline",
+      "faithfulness": "tie",
+      "coverage": "tie"
+    },
+    "uncond-059": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-021": {
+      "quality": "flrs",
+      "repetition": "flrs"
+    },
+    "uncond-009": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-064": {
+      "quality": "flrs",
+      "repetition": "baseline"
+    },
+    "uncond-056": {
+      "quality": "baseline",
+      "repetition": "flrs"
+    },
+    "uncond-004": {
+      "repetition": "tie",
+      "quality": "flrs"
+    },
+    "uncond-084": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-069": {
+      "quality": "flrs",
+      "repetition": "baseline"
+    },
+    "uncond-003": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-094": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-026": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-067": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-045": {
+      "quality": "flrs",
+      "repetition": "flrs"
+    },
+    "uncond-015": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-031": {
+      "quality": "tie",
+      "repetition": "baseline"
+    },
+    "uncond-000": {
+      "quality": "flrs",
+      "repetition": "flrs"
+    },
+    "uncond-012": {
+      "quality": "flrs",
+      "repetition": "baseline"
+    },
+    "uncond-027": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-068": {
+      "quality": "flrs",
+      "repetition": "flrs"
+    },
+    "uncond-002": {
+      "quality": "flrs",
+      "repetition": "baseline"
+    },
+    "uncond-030": {
+      "quality": "flrs",
+      "repetition": "flrs"
+    },
+    "uncond-052": {
+      "quality": "flrs",
+      "repetition": "baseline"
+    },
+    "uncond-093": {
+      "quality": "flrs",
+      "repetition": "baseline"
+    },
+    "uncond-088": {
+      "quality": "tie",
+      "repetition": "flrs"
+    },
+    "uncond-038": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-079": {
+      "quality": "baseline",
+      "repetition": "flrs"
+    },
+    "uncond-097": {
+      "quality": "tie",
+      "repetition": "flrs"
+    },
+    "uncond-023": {
+      "quality": "tie",
+      "repetition": "baseline"
+    },
+    "uncond-020": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-061": {
+      "quality": "flrs",
+      "repetition": "baseline"
+    },
+    "uncond-044": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-037": {
+      "quality": "baseline",
+      "repetition": "flrs"
+    },
+    "uncond-062": {
+      "quality": "tie",
+      "repetition": "flrs"
+    },
+    "uncond-085": {
+      "repetition": "flrs",
+      "quality": "tie"
+    },
+    "uncond-078": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-077": {
+      "repetition": "flrs",
+      "quality": "tie"
+    },
+    "uncond-075": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-024": {
+      "repetition": "tie",
+      "quality": "tie"
+    },
+    "uncond-086": {
+      "repetition": "baseline",
+      "quality": "flrs"
+    },
+    "uncond-025": {
+      "quality": "baseline",
+      "repetition": "flrs"
+    },
+    "uncond-087": {
+      "repetition": "tie",
+      "quality": "flrs"
+    },
+    "uncond-036": {
+      "quality": "tie",
+      "repetition": "flrs"
+    },
+    "uncond-043": {
+      "quality": "baseline",
+      "repetition": "flrs"
+    },
+    "uncond-070": {
+      "quality": "tie",
+      "repetition": "baseline"
+    },
+    "uncond-041": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-029": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-016": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-066": {
+      "quality": "tie",
+      "repetition": "tie"
+    },
+    "uncond-022": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-017": {
+      "quality": "tie",
+      "repetition": "tie"
+    },
+    "uncond-076": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-071": {
+      "quality": "flrs",
+      "repetition": "flrs"
+    },
+    "uncond-058": {
+      "repetition": "flrs",
+      "quality": "flrs"
+    },
+    "uncond-032": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-033": {
+      "repetition": "flrs",
+      "quality": "flrs"
+    },
+    "uncond-011": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-057": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-074": {
+      "quality": "flrs",
+      "repetition": "flrs"
+    },
+    "uncond-001": {
+      "repetition": "baseline",
+      "quality": "tie"
+    },
+    "uncond-091": {
+      "repetition": "flrs",
+      "quality": "tie"
+    },
+    "uncond-028": {
+      "quality": "flrs",
+      "repetition": "baseline"
+    },
+    "uncond-095": {
+      "quality": "tie",
+      "repetition": "tie"
+    },
+    "uncond-005": {
+      "quality": "tie",
+      "repetition": "tie"
+    },
+    "uncond-060": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-082": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-010": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-050": {
+      "repetition": "baseline",
+      "quality": "tie"
+    },
+    "uncond-096": {
+      "quality": "tie",
+      "repetition": "baseline"
+    },
+    "uncond-035": {
+      "repetition": "flrs",
+      "quality": "tie"
+    },
+    "uncond-072": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-073": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-054": {
+      "quality": "baseline",
+      "repetition": "flrs"
+    },
+    "uncond-063": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-034": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-007": {
+      "quality": "flrs",
+      "repetition": "flrs"
+    },
+    "uncond-047": {
+      "quality": "baseline",
+      "repetition": "flrs"
+    },
+    "uncond-042": {
+      "quality": "baseline",
+      "repetition": "flrs"
+    },
+    "uncond-049": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-018": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-090": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-099": {
+      "quality": "tie",
+      "repetition": "baseline"
+    },
+    "uncond-092": {
+      "quality": "flrs",
+      "repetition": "flrs"
+    },
+    "uncond-013": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-081": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-055": {
+      "quality": "tie",
+      "repetition": "tie"
+    },
+    "uncond-046": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-008": {
+      "repetition": "tie",
+      "quality": "flrs"
+    },
+    "uncond-083": {
+      "quality": "tie",
+      "repetition": "flrs"
+    },
+    "uncond-014": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-051": {
+      "quality": "baseline",
+      "repetition": "flrs"
+    },
+    "uncond-053": {
+      "quality": "tie",
+      "repetition": "tie"
+    },
+    "uncond-098": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-048": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-019": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-040": {
+      "quality": "baseline",
+      "repetition": "tie"
+    },
+    "uncond-006": {
+      "repetition": "tie",
+      "quality": "baseline"
+    },
+    "uncond-039": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    },
+    "uncond-089": {
+      "quality": "flrs",
+      "repetition": "tie"
+    },
+    "uncond-065": {
+      "quality": "baseline",
+      "repetition": "flrs"
+    },
+    "uncond-080": {
+      "quality": "baseline",
+      "repetition": "baseline"
+    }
+  }
+}
